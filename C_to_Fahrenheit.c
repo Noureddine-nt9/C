@@ -8,4 +8,5 @@ int main(){
     printf("Enter the temperature en Celsius :");
     scanf("%f",&C);
     C_to_F(C);
+    return 0;
 }
