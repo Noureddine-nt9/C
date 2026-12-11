@@ -11,4 +11,5 @@ int main(){
     printf("Please Enter a number:");
     scanf("%i",&i);
     EvenOdd(i);
+    return 0;
 }
